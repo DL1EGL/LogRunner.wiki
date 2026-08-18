@@ -23,5 +23,9 @@
 
 # LogRunner Prefix
 
+
 # LogRunner DX Cluster Bandmap
 <img width="900" height="854" alt="LogRunner_DX_cluster_bandmap_900" src="https://github.com/user-attachments/assets/1bdb952f-ab58-4ee2-af63-daed59f97cbf" />
+
+# LogRunner DX Cluster Alarm
+<img width="900" height="854" alt="LogRunner_DX_cluster_Alarm_900" src="https://github.com/user-attachments/assets/b060d490-0a05-450e-b747-625f143c4d83" />
