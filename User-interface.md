@@ -16,7 +16,7 @@
 # LogRunner Path
 <img width="900" height="854" alt="LogRunner_Map_Map_Path_900" src="https://github.com/user-attachments/assets/fe4b677f-f7cf-4eb2-af50-534774533637" />
 
-# LogRuner Locator grid
+# LogRunner Locator grid
 <img width="900" height="854" alt="LogRunner_Map_Globe_Path_Grid_900" src="https://github.com/user-attachments/assets/be729621-ece8-4d60-94e6-a8cbe74d1fdf" />
 
 # LogRunner ITU Zones
