@@ -31,6 +31,8 @@
 ### LogRunner Prefix
 <img width="900" height="854" alt="LogRunner_Map_Globe_Path_Prefix_900" src="https://github.com/user-attachments/assets/4f03c8b7-f8eb-49bc-ae85-435355c4aa6f" />
 
+### LogRunner Propagation
+<img width="900" height="658" alt="LogRunner_Propagation_900" src="https://github.com/user-attachments/assets/637eb4bb-b96d-4af5-9365-4a38721a4d69" />
 
 ### LogRunner DX Cluster bandmap
 <img width="900" height="854" alt="LogRunner_DX_cluster_bandmap_900" src="https://github.com/user-attachments/assets/1bdb952f-ab58-4ee2-af63-daed59f97cbf" />
