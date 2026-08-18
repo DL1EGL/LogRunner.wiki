@@ -5,7 +5,7 @@
 <img width="900" height="845" alt="LogRunner_View_Detailt_900" src="https://github.com/user-attachments/assets/c664ffc8-f4a3-475e-90d7-9ac41b70ce8c" />
 
 ### LogRunner Worked bands
-<img width="900" height="854" alt="LogRunner_WorkedBands_900" src="https://github.com/user-attachments/assets/3fd42ab4-7c1b-4083-b5d9-cbd66e78199c" />
+<img width="900" height="543" alt="LogRunner_WorkedBands_900" src="https://github.com/user-attachments/assets/c901282e-e9c5-4514-8bf6-47468a8e6403" />
 
 ### LogRunner Map
 <img width="900" height="854" alt="LogRunner_Map_Map_900" src="https://github.com/user-attachments/assets/5e61d93d-5288-4135-948d-88422c203056" />
