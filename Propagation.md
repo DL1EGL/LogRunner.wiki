@@ -2,7 +2,7 @@ Der einzige Bereich in LogRunner, der nichts anfasst. Er füllt kein Feld, ände
 
 Die Zahlen stammen von **hamqsl.com** (N0NBH). LogRunner holt sie höchstens stündlich ab und legt die Antwort lokal ab. Ohne Verbindung steht der letzte Abruf mit seinem Zeitstempel da; nach drei Stunden ohne frische Werte markiert das Panel sie als *veraltet*.
 
-## 1. Die acht Kacheln
+### 1. Die acht Kacheln
 
 | Kachel | Bedeutung |
 | --- | --- |
@@ -17,7 +17,7 @@ Die Zahlen stammen von **hamqsl.com** (N0NBH). LogRunner holt sie höchstens st�
 
 Die Kürzel bleiben in jeder Sprache dieselben – ein zu „SFZ" verdeutschter Solarfluss wäre eine Angabe, die niemand wiedererkennt. Der ausgeschriebene Name steht im Tooltip.
 
-## 2. Der Trend je Wert
+### 2. Der Trend je Wert
 
 Die Karten sagen, **wie** die Bedingungen sind. Die Frage, nach der man tatsächlich handelt, ist aber eine andere: **werden sie besser oder schlechter?**
 
@@ -28,7 +28,7 @@ Vier der acht Werte lassen sich fortschreiben. Sie tragen deshalb je **einen Pfe
 SFI  152  ▲ +6   ╱‾      SN   87  ▲ +4   ╱‾
 A      7  ▼ −2   ‾╲      K     2  ▼ −2   ‾╲
 
-### Grün heißt besser – immer
+#### Grün heißt besser – immer
 
 Beim Solarfluss und der Sonnenfleckenzahl ist das der **steigende** Pfeil, beim A- und K-Index der **fallende**. Ein grüner Pfeil zeigt also in der einen Zeile nach oben und in der nächsten nach unten. Das ist kein Fehler, sondern der Kern der Darstellung:
 
@@ -37,7 +37,7 @@ Beim Solarfluss und der Sonnenfleckenzahl ist das der **steigende** Pfeil, beim 
 
 Auch die Worte richten sich nach der Farbe, nicht nach dem Pfeil: ein fallender K-Index liest sich als *verbessert sich*.
 
-### Wann überhaupt ein Pfeil erscheint
+#### Wann überhaupt ein Pfeil erscheint
 
 Jeder Wert hat eine eigene Schwelle. Darunter gilt er als stabil.
 
@@ -50,7 +50,7 @@ Jeder Wert hat eine eigene Schwelle. Darunter gilt er als stabil.
 
 Der K-Index bekommt keinen Spielraum: neun ganzzahlige Stufen, jede davon ein anderes Bandbild. Beim Solarfluss dagegen wandern zwei, drei Punkte zwischen zwei Abrufen, ohne etwas zu heißen.
 
-### Ein Trend muss zweimal gesehen werden
+#### Ein Trend muss zweimal gesehen werden
 
 Der Feed springt zwischen zwei Messungen gern um einen Punkt hin und her. Ein Pfeil, der bei jedem dieser Sprünge umkippt, wäre Rauschen im Gewand einer Information.
 
@@ -58,7 +58,7 @@ Eine Richtung wird deshalb erst angezeigt, wenn die **vorherige Messung dieselbe
 
 Ausnahme: Solange es noch keine vorletzte Messung gibt, wird die einzelne vorhandene Differenz gezeigt – ein zwei Messungen tiefer Verlauf stünde sonst dauerhaft auf *stabil*.
 
-## 3. Der Gesamttrend (*Overall trend*)
+### 3. Der Gesamttrend (*Overall trend*)
 
 Unter den Kacheln steht **eine Zeile für den, der sonst nichts liest**. Sie besteht aus drei Teilen, die drei verschiedene Fragen beantworten:
 
@@ -72,7 +72,7 @@ eine eigene, größere Schwelle. Auch die Bestätigung über zwei Messungen gilt
 
 **3. Die kleine Kurve – welche Form der Verlauf zuletzt hatte.**
 
-### Wie die Zahl entsteht
+#### Wie die Zahl entsteht
 
 Jeder der vier Werte wird zuerst auf eine Skala von 0 bis 1 gebracht, wobei 0 immer das schlechtere Ende ist. Die Bereiche sind nicht die theoretischen Extreme, sondern die Spanne zwischen „so schlecht wie es wird" und „so gut wie es wird":
 
@@ -99,13 +99,13 @@ Der Solarfluss wiegt am schwersten, weil er entscheidet, welche Bänder überhau
 
 Fehlt ein Wert im Abruf, fällt er heraus und die übrigen Gewichte tragen den Rest – ein Dokument ohne Sonnenfleckenzahl bekommt also den Wert der anderen drei (im Beispiel: 55,4) und nicht eine schlechte Note für eine Zahl, die gar nicht da war.
 
-### Was die Zahl ist – und was nicht
+#### Was die Zahl ist – und was nicht
 
 Sie ist **zum Vergleich mit sich selbst** gedacht und mit sonst nichts. Vier Messwerte ergeben zusammen keine Messung von irgendetwas; es gibt keine Skala in der Ausbreitungslehre, auf der „54" etwas bedeutete. Was der Wert kann, ist die Frage beantworten: *steht es jetzt besser da als vor drei Stunden?* Genau dafür existiert er.
 
 Er ist entsprechend **nicht** vergleichbar mit Angaben anderer Programme, nicht mit dem Vortag in absoluten Zahlen zu verrechnen und keine Vorhersage.
 
-## 4. Der Zeitraum
+### 4. Der Zeitraum
 
 Rechts in derselben Zeile: **3 / 6 / 12 / 24 Stunden**, voreingestellt drei. Diese Auswahl entscheidet **beides**:
 
@@ -116,7 +116,7 @@ Verglichen wird gegen die **neueste Messung, die mindestens so alt ist wie das F
 
 Drei Stunden entsprechen ungefähr drei Messungen und sind die kürzeste Spanne, über die der Feed sich überhaupt bewegt hat. Ein Tag ist so weit zurück, wie ein Trend noch etwas über heute sagt.
 
-## 5. Die kleinen Kurven
+### 5. Die kleinen Kurven
 
 Linien und sonst nichts: keine Achsen, keine Skala, kein Gitter. Gefragt ist nicht „wie hoch ist der Solarfluss" – die Zahl steht daneben –, sondern „welche Form hatte er zuletzt". In einer Kurve von kaum zwanzig Pixeln Höhe macht jede zusätzliche Markierung das schwerer statt leichter.
 
@@ -124,7 +124,7 @@ Jede Kurve skaliert auf **ihre eigenen** Extremwerte. Ein Anstieg des A-Index is
 
 Gezeichnet werden nur Messungen **innerhalb** des gewählten Fensters – die älteren werden zwar vorgehalten, aber nur, damit die Differenzen etwas zum Vergleichen haben. Bei mehr als 32 Punkten wird gleichmäßig ausgedünnt, nie am alten Ende abgeschnitten: eine Linie aus dem halben Fenster zeigte eine Form, die das Fenster nicht hatte.
 
-## 6. Die Bandtabelle und die Spalte *Tendenz*
+### 6. Die Bandtabelle und die Spalte *Tendenz*
 
 Unter dem Gesamttrend steht die Tabelle, um die es eigentlich geht: **vier Bandgruppen × Tag und Nacht**, jede Zelle grün, gelb oder rot. Das sind N0NBHs Einschätzungen, unverändert übernommen.
 
