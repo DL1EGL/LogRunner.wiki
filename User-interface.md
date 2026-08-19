@@ -42,14 +42,28 @@ The only section in LogRunner that doesn’t do anything. It doesn’t fill in a
 
 <img width="900" height="658" alt="LogRunner_Propagation_900" src="https://github.com/user-attachments/assets/716f42ee-7fc1-4e2e-9446-9ea3fc1a0d3f" />
 
-### DX Cluster bandmap
+---
+
+### DX cluster
+
+### DX cluster Servers
+
+### DX cluster Filter
+
+### DX cluster Alarm
+
+<img width="900" height="854" alt="LogRunner_DX_cluster_Alarm_900" src="https://github.com/user-attachments/assets/b060d490-0a05-450e-b747-625f143c4d83" />
+
+### DX cluster Spot
+
+### DX cluster Table
+
+### DX cluster Band map
 
 The band map display shows the individual DX cluster reports on the respective band, categorised by mode. The display can be filtered using the band filter above. **Clicking** on an entry transfers the data to the QSO entry form and, if CAT control is active, sends the information to the connected transceiver. **Double-clicking** opens the qrz.com page for the station in question. The ‘**Drop after**’ option allows you to specify after how many minutes an individual entry is removed from the band map.
 
 <img width="900" height="1054" alt="LogRunner_DX_cluster_bandmap_900" src="https://github.com/user-attachments/assets/f8141346-89f3-4ae7-84dc-a26f0c610629" />
 
-### DX Cluster alarm
-<img width="900" height="854" alt="LogRunner_DX_cluster_Alarm_900" src="https://github.com/user-attachments/assets/b060d490-0a05-450e-b747-625f143c4d83" />
+### DX cluster Statistics
 
-### DX Cluster statistics
 <img width="900" height="861" alt="LogRunner_DX_cluster_Statistics_900" src="https://github.com/user-attachments/assets/fb0b5cea-0bdd-4d31-9cb5-373c65e1dc9f" />
