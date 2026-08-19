@@ -6,11 +6,9 @@
 
 ### DX cluster
 
-### DX cluster Servers
+### DX cluster > Servers
 
-### DX cluster Filter
-
-DX Cluster > Filter
+### DX cluster > Filter
 
 The filter function is implemented in LogRunner. No filter settings are configured on the DX Cluster server. Multiple filter entries in a filter field must be separated by commas. The “*” character can be used as a wildcard. You can filter by call sign, region, frequency, band, mode, spotter, spotter region, and comment.
 
@@ -20,17 +18,19 @@ You can reset all filters by clicking “Clear filter.”
 
 <img width="900" height="170" alt="LogRunner_DX_cluster_Filters_900" src="https://github.com/user-attachments/assets/4394906b-4091-46bd-8bae-cfd8d57a0a3e" />
 
-### DX cluster Alarm
+### DX cluster > Alarm
 
 Alarm allows you to create as many alarm entries as you like. Multiple entries in a field can be separated by commas. The alarm event is visually displayed in the table and can optionally be played as an audio alarm using a .WAV file. The volume of the audio alarm can be adjusted in LogRunner. Each alarm can be individually enabled or disabled.
 
 <img width="900" height="235" alt="LogRunner_DX_cluster_Alarm_900" src="https://github.com/user-attachments/assets/263e3ce8-c493-4ab9-be89-9893cf6b3e8c" />
 
-### DX cluster Spot
+### DX cluster > Spot
 
 <img width="900" height="151" alt="LogRunner_DX_cluster_Spot_900" src="https://github.com/user-attachments/assets/036144aa-48d3-47c9-9281-74116e574e9e" />
 
-### DX cluster Table
+### DX cluster > Table
+
+<img width="900" height="701" alt="LogRunner_DX_cluster_table_900" src="https://github.com/user-attachments/assets/20344bc0-a6df-412f-b082-d2ea8c13492f" />
 
 ### DX cluster Band map
 
@@ -92,7 +92,7 @@ Native support for the ICOM CI-V protocol allows the waterfall display to be sho
 
 **Drop after** The setting configured under DX Cluster > Band map > Drop after x Minutes — also applies to the waterfall display.
 
-<img width="900" height="738" alt="LogRunner_Waterfall4_900" src="https://github.com/user-attachments/assets/08d19251-16bb-4e0c-9860-789ddb3d9b45" />
+<img width="900" height="701" alt="LogRunner_Waterfall5_900" src="https://github.com/user-attachments/assets/53a8881e-9df4-4c4f-8cc3-0eb1c1654a75" />
 
 ### Worked bands
 <img width="900" height="543" alt="LogRunner_WorkedBands_900" src="https://github.com/user-attachments/assets/c901282e-e9c5-4514-8bf6-47468a8e6403" />
