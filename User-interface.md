@@ -35,7 +35,7 @@
 
 The only section in LogRunner that doesn’t do anything. It doesn’t fill in any fields, doesn’t change any QSOs and doesn’t set any frequencies. It answers the question that arises **before** you turn the tuning knob: Is there a signal at all – and if so, where? The figures come from **hamqsl.com** (N0NBH). LogRunner fetches them at most once an hour and stores the response locally. Without a connection, the last retrieval remains displayed with its timestamp; after three hours without fresh data, the panel marks it as *out of date*.
 
-<img width="900" height="658" alt="LogRunner_Propagation_900" src="https://github.com/user-attachments/assets/637eb4bb-b96d-4af5-9365-4a38721a4d69" />
+<img width="900" height="658" alt="LogRunner_Propagation_900" src="https://github.com/user-attachments/assets/716f42ee-7fc1-4e2e-9446-9ea3fc1a0d3f" />
 
 ### DX Cluster bandmap
 
