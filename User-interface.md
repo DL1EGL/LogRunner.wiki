@@ -69,6 +69,9 @@ The only section in LogRunner that doesn’t do anything. It doesn’t fill in a
 ### Waterfall
 
 Native support for the ICOM CI-V protocol allows the waterfall display to be shown in LogRunner. Above the display, messages from the DX clusters for the visible amateur radio band are shown. Clicking on a message or on waterfall synchronises the transceiver to the relevant frequency and mode.
+
+**Important:** The transceiver should be set to FIX for the waterfall display. If CENT is enabled, the waterfall display in LogRunner will jump when the frequency is changed beyond the transceiver's VFO range.
+
 <img width="900" height="738" alt="LogRunner_Waterfall_900" src="https://github.com/user-attachments/assets/fd7353ac-0a08-4994-a4cc-fba9762cdfb7" />
 
 ### Worked bands
