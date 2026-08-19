@@ -36,9 +36,15 @@
 
 ### LogRunner DX Cluster bandmap
 
-The band map display shows the individual DX cluster reports on the respective band, categorised by mode. The display can be filtered using the band filter above. Clicking on an entry transfers the data to the QSO entry form and, if CAT control is active, sends the information to the connected transceiver. Double-clicking opens the qrz.com page for the station in question.
+*The band map display shows the individual DX cluster reports on the respective band, categorised by mode. 
 
-The ‘Drop after’ option allows you to specify after how many minutes an individual entry is removed from the band map.
+*The display can be filtered using the band filter above. 
+
+*Clicking on an entry transfers the data to the QSO entry form and, if CAT control is active, sends the information to the connected transceiver. 
+
+*Double-clicking opens the qrz.com page for the station in question.
+
+*The ‘Drop after’ option allows you to specify after how many minutes an individual entry is removed from the band map.
 
 <img width="900" height="854" alt="LogRunner_DX_cluster_bandmap_900" src="https://github.com/user-attachments/assets/1bdb952f-ab58-4ee2-af63-daed59f97cbf" />
 
