@@ -10,11 +10,25 @@
 
 ### DX cluster Filter
 
+DX Cluster > Filter
+
+The filter function is implemented in LogRunner. No filter settings are configured on the DX Cluster server. Multiple filter entries in a filter field must be separated by commas. The “*” character can be used as a wildcard. You can filter by call sign, region, frequency, band, mode, spotter, spotter region, and comment.
+
+If “My region” is selected, only reports from your own region will be displayed.
+
+You can reset all filters by clicking “Clear filter.”
+
+<img width="1173" height="221" alt="LogRunner_DX_cluster_Filters" src="https://github.com/user-attachments/assets/b51a0c5f-45df-4b7a-854c-7c55a371d686" />
+
 ### DX cluster Alarm
 
-<img width="900" height="854" alt="LogRunner_DX_cluster_Alarm_900" src="https://github.com/user-attachments/assets/b060d490-0a05-450e-b747-625f143c4d83" />
+Alarm allows you to create as many alarm entries as you like. Multiple entries in a field can be separated by commas. The alarm event is visually displayed in the table and can optionally be played as an audio alarm using a .WAV file. The volume of the audio alarm can be adjusted in LogRunner. Each alarm can be individually enabled or disabled.
+
+<img width="900" height="235" alt="LogRunner_DX_cluster_Alarm_900" src="https://github.com/user-attachments/assets/263e3ce8-c493-4ab9-be89-9893cf6b3e8c" />
 
 ### DX cluster Spot
+
+<img width="900" height="151" alt="LogRunner_DX_cluster_Spot_900" src="https://github.com/user-attachments/assets/036144aa-48d3-47c9-9281-74116e574e9e" />
 
 ### DX cluster Table
 
