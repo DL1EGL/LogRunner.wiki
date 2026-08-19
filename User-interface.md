@@ -20,7 +20,7 @@
 
 ### DX cluster Band map
 
-The band map display shows the individual DX cluster reports on the respective band, categorised by mode. The display can be filtered using the band filter above. **Clicking** on an entry transfers the data to the QSO entry form and, if CAT control is active, sends the information to the connected transceiver. **Double-clicking** opens the qrz.com page for the station in question. The ‘**Drop after**’ option allows you to specify after how many minutes an individual entry is removed from the band map.
+The band map display shows the individual DX cluster reports on the respective band, categorised by mode. The display can be filtered using the band filter above. **Clicking** on an entry transfers the data to the QSO entry form and, if CAT control is active, sends the information to the connected transceiver. **Double-clicking** opens the qrz.com page for the station in question. The ‘**Drop after**’ option allows you to specify after how many minutes an individual entry is removed from the band map, map and waterfall.
 
 <img width="900" height="1054" alt="LogRunner_DX_cluster_bandmap_900" src="https://github.com/user-attachments/assets/f8141346-89f3-4ae7-84dc-a26f0c610629" />
 
@@ -39,28 +39,28 @@ Double-clicking opens qrz.com The “Delete” button deletes the entry from the
 
 <img width="900" height="854" alt="LogRunner_Map_Map_900" src="https://github.com/user-attachments/assets/5e61d93d-5288-4135-948d-88422c203056" />
 
-### Globe
+### Map > Globe
 <img width="900" height="854" alt="LogRunner_Map_Globe_900" src="https://github.com/user-attachments/assets/d29f7fb4-d76f-41ea-9984-0b98c56f1986" />
 
-### Azimuth
+### Map > Azimuth
 <img width="900" height="854" alt="LogRunner_Map_Azimuth_900" src="https://github.com/user-attachments/assets/51b0e7da-2946-4306-a4e7-5a60731d1c78" />
 
-### Path
+### Map > Path
 <img width="900" height="854" alt="LogRunner_Map_Map_Path_900" src="https://github.com/user-attachments/assets/fe4b677f-f7cf-4eb2-af50-534774533637" />
 
-### Locator grid
+### Map > Locator grid
 <img width="900" height="854" alt="LogRunner_Map_Globe_Path_Grid_900" src="https://github.com/user-attachments/assets/be729621-ece8-4d60-94e6-a8cbe74d1fdf" />
 
-### CQ Zones
+### Map > CQ Zones
 <img width="900" height="854" alt="LogRunner_Map_Globe_Path_CQZone_900" src="https://github.com/user-attachments/assets/02a6b310-1759-4cb0-93fd-8a7e49784979" />
 
-### ITU Zones
+### Map > ITU Zones
 <img width="900" height="854" alt="LogRunner_Map_Globe_Path_ITUZone_900" src="https://github.com/user-attachments/assets/34f5a0a2-3677-4aeb-b0ad-7799923827bc" />
 
-### Prefix
+### Map > Prefix
 <img width="900" height="854" alt="LogRunner_Map_Globe_Path_Prefix_900" src="https://github.com/user-attachments/assets/4f03c8b7-f8eb-49bc-ae85-435355c4aa6f" />
 
-### DX cluster
+### Map > DX cluster
 
 **Drop after** The setting configured under DX Cluster > Band map > Drop after x Minutes — also applies to the waterfall display.
 
