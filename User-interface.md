@@ -78,7 +78,7 @@ Native support for the ICOM CI-V protocol allows the waterfall display to be sho
 
 **Drop after** The setting configured under DX Cluster > Band map > Drop after x Minutes — also applies to the waterfall display.
 
-<img width="900" height="732" alt="LogRunner_Waterfall3_900" src="https://github.com/user-attachments/assets/ae8bb226-4b39-430c-82fd-d69947662849" />
+<img width="900" height="738" alt="LogRunner_Waterfall4_900" src="https://github.com/user-attachments/assets/08d19251-16bb-4e0c-9860-789ddb3d9b45" />
 
 ### Worked bands
 <img width="900" height="543" alt="LogRunner_WorkedBands_900" src="https://github.com/user-attachments/assets/c901282e-e9c5-4514-8bf6-47468a8e6403" />
