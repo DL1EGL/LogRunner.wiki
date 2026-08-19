@@ -8,6 +8,10 @@
 
 ### DX cluster > Servers
 
+DX Cluster Servers displays the connection status with each server in the DX Cluster network.
+
+<img width="1205" height="206" alt="LogRunner_DX_cluster_Servers" src="https://github.com/user-attachments/assets/dc56b0f6-cff6-44cd-8b01-3258fc6eadbf" />
+
 ### DX cluster > Filter
 
 The filter function is implemented in LogRunner. No filter settings are configured on the DX Cluster server. Multiple filter entries in a filter field must be separated by commas. The “*” character can be used as a wildcard. You can filter by call sign, region, frequency, band, mode, spotter, spotter region, and comment.
