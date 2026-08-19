@@ -60,6 +60,10 @@ Double-clicking opens qrz.com The “Delete” button deletes the entry from the
 ### Prefix
 <img width="900" height="854" alt="LogRunner_Map_Globe_Path_Prefix_900" src="https://github.com/user-attachments/assets/4f03c8b7-f8eb-49bc-ae85-435355c4aa6f" />
 
+### DX cluster
+
+**Drop after** The setting configured under DX Cluster > Band map > Drop after x Minutes — also applies to the waterfall display.
+
 ### Propagation
 
 The only section in LogRunner that doesn’t do anything. It doesn’t fill in any fields, doesn’t change any QSOs and doesn’t set any frequencies. It answers the question that arises **before** you turn the tuning knob: Is there a signal at all – and if so, where? The figures come from **hamqsl.com** (N0NBH). LogRunner fetches them at most once an hour and stores the response locally. Without a connection, the last retrieval remains displayed with its timestamp; after three hours without fresh data, the panel marks it as *out of date*.
@@ -72,7 +76,7 @@ Native support for the ICOM CI-V protocol allows the waterfall display to be sho
 
 **Important:** The transceiver should be set to **FIX** for the waterfall display. If CENT is enabled, the waterfall display in LogRunner will jump when the frequency is changed beyond the transceiver's VFO range.
 
-**Drop after** The setting configured under DX Cluster > Band Map > Drop after x Minutes — also applies to the waterfall display.
+**Drop after** The setting configured under DX Cluster > Band map > Drop after x Minutes — also applies to the waterfall display.
 
 <img width="900" height="732" alt="LogRunner_Waterfall3_900" src="https://github.com/user-attachments/assets/ae8bb226-4b39-430c-82fd-d69947662849" />
 
