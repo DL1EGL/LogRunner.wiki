@@ -1,163 +1,164 @@
-Der einzige Bereich in LogRunner, der nichts anfasst. Er füllt kein Feld, ändert kein QSO und stellt keine Frequenz. Er beantwortet die Frage, die **vor** dem Griff zum Abstimmknopf steht: Geht überhaupt etwas – und wenn ja, wo?
+The one part of LogRunner that touches nothing. It fills no field, changes no QSO and sets no frequency. It answers the question that comes **before** reaching for the tuning knob: is anything happening at all – and if so, where?
 
-Die Zahlen stammen von **hamqsl.com** (N0NBH). LogRunner holt sie höchstens stündlich ab und legt die Antwort lokal ab. Ohne Verbindung steht der letzte Abruf mit seinem Zeitstempel da; nach drei Stunden ohne frische Werte markiert das Panel sie als *veraltet*.
+The figures come from **hamqsl.com** (N0NBH). LogRunner fetches them at most once an hour and keeps the answer locally. With no connection the last fetch stays on screen with its timestamp; after three hours without fresh figures the panel marks them *out of date*.
 
-### 1. Die acht Kacheln
+### 1. The eight cards
 
-| Kachel | Bedeutung |
+| Card | What it is |
 | --- | --- |
-| **SFI** | Solarer Fluss auf 10,7 cm in SFU – das Maß, an dem alles andere hängt |
-| **SN** | Sonnenfleckenzahl |
-| **A** | A-Index, Tagesmittel der erdmagnetischen Störung |
-| **K** | K-Index, die letzten drei Stunden |
-| **MUF** | Höchste nutzbare Frequenz in MHz |
-| **X-Ray** | Röntgenfluss der Sonne in Klassenschreibweise (`C1.8`) |
-| **Geomag** | Zustand des Erdmagnetfelds (`QUIET`, `UNSETTLED`, `ACTIVE`, …) |
-| **S/N** | Störpegel in S-Stufen (`S1-S2`) |
+| **SFI** | Solar flux at 10.7 cm in SFU – the figure everything else hangs on |
+| **SN** | Sunspot number |
+| **A** | A index, daily average of geomagnetic disturbance |
+| **K** | K index, the last three hours |
+| **MUF** | Maximum usable frequency, in MHz |
+| **X-Ray** | Solar X-ray flux, in the usual class notation (`C1.8`) |
+| **Geomag** | State of the geomagnetic field (`QUIET`, `UNSETTLED`, `ACTIVE`, …) |
+| **S/N** | Noise level in S units (`S1-S2`) |
 
-Die Kürzel bleiben in jeder Sprache dieselben – ein zu „SFZ" verdeutschter Solarfluss wäre eine Angabe, die niemand wiedererkennt. Der ausgeschriebene Name steht im Tooltip.
+The abbreviations stay the same in every language – a solar flux localised into something else would be a figure nobody recognises. The full name is in the tooltip.
 
-### 2. Der Trend je Wert
+### 2. The trend on each figure
 
-Die Karten sagen, **wie** die Bedingungen sind. Die Frage, nach der man tatsächlich handelt, ist aber eine andere: **werden sie besser oder schlechter?**
+The cards say **how** conditions are. The question anybody actually acts on is a different one: **are they getting better or worse?**
 
-Ein K-Index von 3, der von 5 herunterkommt, heißt: die Störung klingt ab, die Bänder kommen zurück. Ein K-Index von 3, der von 1 heraufkommt, heißt: eine Störung zieht auf. Dieselbe Zahl, entgegengesetzte Entscheidung. Aus einer einzelnen Messung ist das nicht zu lesen.
+A K index of 3 that has come down from 5 means the disturbance is dying away and the bands are coming back. A K index of 3 that has come up from 1 means a disturbance is arriving. The same number, the opposite decision. A single reading cannot tell you which.
 
-Vier der acht Werte lassen sich fortschreiben. Sie tragen deshalb je **einen Pfeil, eine Differenz und eine kleine Kurve**:
+Four of the eight figures can be carried forward over time. Each of them therefore has **an
+arrow, a difference and a small line**:
 
 SFI  152  ▲ +6   ╱‾      SN   87  ▲ +4   ╱‾
 A      7  ▼ −2   ‾╲      K     2  ▼ −2   ‾╲
 
-#### Grün heißt besser – immer
+#### Green means better – always
 
-Beim Solarfluss und der Sonnenfleckenzahl ist das der **steigende** Pfeil, beim A- und K-Index der **fallende**. Ein grüner Pfeil zeigt also in der einen Zeile nach oben und in der nächsten nach unten. Das ist kein Fehler, sondern der Kern der Darstellung:
+For solar flux and sunspot number that is the **rising** arrow; for the A and K index it is the **falling** one. So a green arrow points up on one line and down on the next. That is not a bug, it is the whole design:
 
-* Die **Form** des Pfeils sagt, was die Zahl getan hat.
-* Die **Farbe** sagt, was das bedeutet.
+* The **shape** of the arrow says what the number did.
+* The **colour** says what that means.
 
-Auch die Worte richten sich nach der Farbe, nicht nach dem Pfeil: ein fallender K-Index liest sich als *verbessert sich*.
+The wording follows the colour rather than the arrow too: a falling K index reads *improving*.
 
-#### Wann überhaupt ein Pfeil erscheint
+#### When an arrow appears at all
 
-Jeder Wert hat eine eigene Schwelle. Darunter gilt er als stabil.
+Each figure has its own threshold. Below it, the figure counts as steady.
 
-| Wert | Bewegung, ab der ein Pfeil erscheint | steigend bedeutet | fallend bedeutet |
+| Figure | Movement needed for an arrow | Rising means | Falling means |
 | --- | --- | --- | --- |
-| **SFI** | mehr als 3 SFU | besser | schlechter |
-| **SN** | mehr als 3 | besser | schlechter |
-| **A** | mehr als 2 | **schlechter** | **besser** |
-| **K** | jede Bewegung | **schlechter** | **besser** |
+| **SFI** | more than 3 SFU | better | worse |
+| **SN** | more than 3 | better | worse |
+| **A** | more than 2 | **worse** | **better** |
+| **K** | any movement at all | **worse** | **better** |
 
-Der K-Index bekommt keinen Spielraum: neun ganzzahlige Stufen, jede davon ein anderes Bandbild. Beim Solarfluss dagegen wandern zwei, drei Punkte zwischen zwei Abrufen, ohne etwas zu heißen.
+The K index gets no margin: nine whole-numbered steps, and every one of them is a different picture of the bands. Solar flux, by contrast, wanders by two or three points between readings without meaning anything.
 
-#### Ein Trend muss zweimal gesehen werden
+#### A trend has to be seen twice
 
-Der Feed springt zwischen zwei Messungen gern um einen Punkt hin und her. Ein Pfeil, der bei jedem dieser Sprünge umkippt, wäre Rauschen im Gewand einer Information.
+The feed likes to jump a point back and forth between readings. An arrow that flipped on every one of those jumps would be noise dressed up as information.
 
-Eine Richtung wird deshalb erst angezeigt, wenn die **vorherige Messung dieselbe Richtung** ergeben hat. Sonst steht dort *stabil*. Der Preis: eine echte Wende erscheint eine Messung zu spät. Bei einer stündlichen Zahl ist das die richtige Seite, auf der man falsch liegt.
+A direction is therefore only shown once the **previous reading gave the same direction**. Otherwise the panel says *steady*. The price: a genuine turn is reported one reading late. For a figure that arrives hourly, that is the right side to be wrong on.
 
-Ausnahme: Solange es noch keine vorletzte Messung gibt, wird die einzelne vorhandene Differenz gezeigt – ein zwei Messungen tiefer Verlauf stünde sonst dauerhaft auf *stabil*.
+One exception: while there is no reading before last to ask, the single difference on hand is shown – a history two readings deep would otherwise sit at *steady* whatever the sun was doing.
 
-### 3. Der Gesamttrend (*Overall trend*)
+### 3. The Overall trend
 
-Unter den Kacheln steht **eine Zeile für den, der sonst nichts liest**. Sie besteht aus drei Teilen, die drei verschiedene Fragen beantworten:
+Below the cards is **one line for somebody who reads nothing else on the panel**. It has three parts, and they answer three different questions:
 
-Gesamttrend:  [▲ verbessert sich +7]   ▓▓▓▓▓▓▓░░░░░ 54   ╱‾   Zeitraum [3h] 6h 12h 24h
-                   Richtung              Niveau      Verlauf
+Overall trend:  [▲ improving +7]   ▓▓▓▓▓▓▓░░░░░ 54   ╱‾   Period [3h] 6h 12h 24h
+                    direction           level        shape
 
-**1. Der farbige Chip – wohin es geht.** Pfeil, Wort und Differenz, nach denselben Regeln wie die Einzelwerte: grün heißt besser. Die Schwelle ist hier **5 Punkte** – ein gewichteter Mittelwert aus vier Zahlen bewegt sich weniger als jede einzelne von ihnen, deshalb bekommt er
-eine eigene, größere Schwelle. Auch die Bestätigung über zwei Messungen gilt hier.
+**1. The coloured chip – which way it is going.** Arrow, word and difference, by the same rules as the individual figures: green means better. The threshold here is **5 points** – a weighted average of four figures moves less than any one of them, so it gets its own, larger
+threshold. The two-reading confirmation applies here as well.
 
-**2. Der Balken mit der Zahl – wie gut es gerade ist.** Ein Wert zwischen 0 und 100. Er bleibt bewusst in der Akzentfarbe und borgt sich das Grün des Trends **nicht** aus: „wie gut" und „wohin" sind zwei verschiedene Aussagen, und in einer Farbe gezeichnet wäre keine von beiden mehr lesbar.
+**2. The bar and the number – how good it is right now.** A value between 0 and 100. It stays deliberately in the accent colour and does **not** borrow the green of the trend: "how good" and "which way" are two different statements, and drawn in one colour neither would be readable any more.
 
-**3. Die kleine Kurve – welche Form der Verlauf zuletzt hatte.**
+**3. The small line – what shape the recent history had.**
 
-#### Wie die Zahl entsteht
+#### How the number is arrived at
 
-Jeder der vier Werte wird zuerst auf eine Skala von 0 bis 1 gebracht, wobei 0 immer das schlechtere Ende ist. Die Bereiche sind nicht die theoretischen Extreme, sondern die Spanne zwischen „so schlecht wie es wird" und „so gut wie es wird":
+Each of the four figures is first put on a scale of nought to one, with nought always the worse end. The ranges are not the theoretical extremes but the span between "as bad as it gets" and "as good as it gets":
 
-| Wert | Bereich | Richtung | Gewicht |
+| Figure | Range | Direction | Weight |
 | --- | --- | --- | --- |
-| **SFI** | 60 – 220 SFU | höher ist besser | **35 %** |
-| **SN** | 0 – 200 | höher ist besser | **15 %** |
-| **A** | 0 – 10 | niedriger ist besser | **25 %** |
-| **K** | 0 – 9 | niedriger ist besser | **25 %** |
+| **SFI** | 60 – 220 SFU | higher is better | **35 %** |
+| **SN** | 0 – 200 | higher is better | **15 %** |
+| **A** | 0 – 10 | lower is better | **25 %** |
+| **K** | 0 – 9 | lower is better | **25 %** |
 
-Werte außerhalb werden gekappt: ein Solarfluss von 300 ist nicht dreimal so gut wie einer von 220, er ist schlicht das obere Ende der Skala.
+Values outside the range are clamped: a solar flux of 300 is not three times as good as one of 220, it is simply the top of the scale.
 
-Der Solarfluss wiegt am schwersten, weil er entscheidet, welche Bänder überhaupt existieren. Die Sonnenfleckenzahl wiegt am leichtesten, weil sie weitgehend dieselbe Aussage ein zweites Mal macht. Die beiden erdmagnetischen Werte wiegen zusammen so viel wie der Solarfluss: sie können kein Band öffnen, aber jeder von beiden kann alle schließen.
+Solar flux carries the most weight because it decides which bands exist at all. The sunspot number carries the least because it is largely the same statement made a second time. The two geomagnetic figures together weigh as much as the flux: they cannot open a band, but either of
+them can shut every one of them.
 
-**Rechenbeispiel** – SFI 152, SN 87, A 7, K 2:
+**Worked example** – SFI 152, SN 87, A 7, K 2:
 
-| Wert | normiert | × Gewicht |
+| Figure | Normalised | × weight |
 | --- | --- | --- |
-| SFI 152 | (152 − 60) / 160 = 0,575 | 0,201 |
-| SN 87 | 87 / 200 = 0,435 | 0,065 |
-| A 7 | 1 − 7/10 = 0,300 | 0,075 |
-| K 2 | 1 − 2/9 = 0,778 | 0,194 |
-| | **Summe** | **0,536 → Score 53,6** |
+| SFI 152 | (152 − 60) / 160 = 0.575 | 0.201 |
+| SN 87 | 87 / 200 = 0.435 | 0.065 |
+| A 7 | 1 − 7/10 = 0.300 | 0.075 |
+| K 2 | 1 − 2/9 = 0.778 | 0.194 |
+| | **Total** | **0.536 → score 53.6** |
 
-Fehlt ein Wert im Abruf, fällt er heraus und die übrigen Gewichte tragen den Rest – ein Dokument ohne Sonnenfleckenzahl bekommt also den Wert der anderen drei (im Beispiel: 55,4) und nicht eine schlechte Note für eine Zahl, die gar nicht da war.
+If a figure is missing from the fetch it drops out and the remaining weights carry the rest of the way – a document without a sunspot number is scored on the other three (55.4 in this example) rather than being marked down for a number that was never there.
 
-#### Was die Zahl ist – und was nicht
+#### What the number is – and what it is not
 
-Sie ist **zum Vergleich mit sich selbst** gedacht und mit sonst nichts. Vier Messwerte ergeben zusammen keine Messung von irgendetwas; es gibt keine Skala in der Ausbreitungslehre, auf der „54" etwas bedeutete. Was der Wert kann, ist die Frage beantworten: *steht es jetzt besser da als vor drei Stunden?* Genau dafür existiert er.
+It is meant to be compared **with itself** and with nothing else. Four readings do not combine into a measurement of anything; there is no scale in propagation science on which "54" means something. What the number can do is answer the question *is this better than it was three hours ago?* That is the entire reason it exists.
 
-Er ist entsprechend **nicht** vergleichbar mit Angaben anderer Programme, nicht mit dem Vortag in absoluten Zahlen zu verrechnen und keine Vorhersage.
+Accordingly it is **not** comparable with figures from other programs, not to be arithmetically set against yesterday in absolute terms, and not a forecast.
 
-### 4. Der Zeitraum
+### 4. The period
 
-Rechts in derselben Zeile: **3 / 6 / 12 / 24 Stunden**, voreingestellt drei. Diese Auswahl entscheidet **beides**:
+To the right on the same line: **3 / 6 / 12 / 24 hours**, three by default. This choice decides **both** things:
 
-* wogegen jede Differenz gerechnet wird – jeder Pfeil, jede Zahl hinter dem Pfeil und der Gesamttrend;
-* wie weit die kleinen Kurven zurückreichen.
+* what every difference is measured against – every arrow, every number behind an arrow and
+  the overall trend;
+* how far back the small lines reach.
 
-Verglichen wird gegen die **neueste Messung, die mindestens so alt ist wie das Fenster**. Fehlt in genau dieser Messung ein Wert, wird eine ältere genommen – aber höchstens noch einmal die Fensterbreite weit. Danach steht lieber gar kein Vergleich als einer über einen ganz anderen Zeitraum als den, der auf der Schaltfläche steht.
+The comparison is made against the **most recent reading that is at least as old as the period**. If that particular reading is missing the figure, an older one is used – but only up to one more period back. Past that, no comparison is shown at all, rather than one taken over quite a different stretch of time than the one on the button.
 
-Drei Stunden entsprechen ungefähr drei Messungen und sind die kürzeste Spanne, über die der Feed sich überhaupt bewegt hat. Ein Tag ist so weit zurück, wie ein Trend noch etwas über heute sagt.
+Three hours is roughly three readings and the shortest span over which the feed has moved at all. A day is as far back as a trend still says anything about today.
 
-### 5. Die kleinen Kurven
+### 5. The small lines
 
-Linien und sonst nichts: keine Achsen, keine Skala, kein Gitter. Gefragt ist nicht „wie hoch ist der Solarfluss" – die Zahl steht daneben –, sondern „welche Form hatte er zuletzt". In einer Kurve von kaum zwanzig Pixeln Höhe macht jede zusätzliche Markierung das schwerer statt leichter.
+Lines and nothing else: no axes, no scale, no grid. What is being asked is not "how high is the solar flux" – the number is right beside it – but "what shape has it had lately", and in a line barely twenty pixels tall every additional marking makes that harder rather than easier.
 
-Jede Kurve skaliert auf **ihre eigenen** Extremwerte. Ein Anstieg des A-Index ist damit auch an einem ruhigen Tag sichtbar; die Höhe sagt dafür nichts Absolutes, und genau darum steht die Zahl daneben. Der Zeitstempel eines Punktes steht im Tooltip.
+Each line scales to **its own** extremes. A rise in the A index is therefore visible even on a quiet day; the height says nothing absolute in exchange, which is exactly why the number stands next to it. The timestamp of a point is in the tooltip.
 
-Gezeichnet werden nur Messungen **innerhalb** des gewählten Fensters – die älteren werden zwar vorgehalten, aber nur, damit die Differenzen etwas zum Vergleichen haben. Bei mehr als 32 Punkten wird gleichmäßig ausgedünnt, nie am alten Ende abgeschnitten: eine Linie aus dem halben Fenster zeigte eine Form, die das Fenster nicht hatte.
+Only readings **inside** the chosen period are drawn – the older ones are kept, but only so that the differences have something to be measured against. Beyond 32 points the series is thinned evenly rather than cut off at the old end: a line drawn from half a period would show a shape the period did not have.
 
-### 6. Die Bandtabelle und die Spalte *Tendenz*
+### 6. The band table and the *Trend* column
 
-Unter dem Gesamttrend steht die Tabelle, um die es eigentlich geht: **vier Bandgruppen × Tag und Nacht**, jede Zelle grün, gelb oder rot. Das sind N0NBHs Einschätzungen, unverändert übernommen.
+Below the overall trend is the table the panel is really about: **four band groups × day and night**, each cell green, amber or red. These are N0NBH's verdicts, passed through unchanged.
 
-Darunter, kleiner, was der Feed über UKW sagt – Aurora und sporadisches E, je Region. An den meisten Tagen steht dort überall *Band zu*; der eine Tag, an dem es nicht so ist, soll ohne Nachfragen auf dem Schirm stehen.
+Below that, smaller, is what the feed says about VHF – aurora and sporadic E, by region. On most days it reads *Band closed* everywhere; the one day it does not should be on screen without having to be asked for.
 
-Die vierte Spalte **Tendenz** stammt dagegen aus dem eigenen Verlauf. Welche Zahl eine Bandgruppe beherrscht, ist keine Erfindung des Programms, sondern steht in jeder Ausbreitungsfibel: die hohen Bänder brauchen Ionisation und leben vom Solarfluss, die tiefen haben davon genug und werden von erdmagnetischer Störung ruiniert.
+The fourth column, **Trend**, comes from LogRunner's own history instead. Which figure governs which group of bands is not this program's invention but stands in every propagation primer: the high bands need ionisation and live or die by the solar flux, the low bands have all the ionisation they need and are ruined by geomagnetic disturbance instead.
 
-| Bandgruppe | maßgeblich | zweite Stimme |
+| Band group | Governed by | Second say |
 | --- | --- | --- |
-| 80 m – 40 m | K-Index | A-Index |
-| 30 m – 20 m | K-Index | SFI |
-| 17 m – 15 m | SFI | K-Index |
-| 12 m – 10 m | SFI | K-Index |
+| 80 m – 40 m | K index | A index |
+| 30 m – 20 m | K index | SFI |
+| 17 m – 15 m | SFI | K index |
+| 12 m – 10 m | SFI | K index |
 
-Sagt die maßgebliche Zahl nichts, spricht die zweite.
+If the governing figure has nothing to say, the second one speaks.
 
-**Das ist keine Vorhersage und wird auch nicht als eine angeboten.** Die Spalte sagt: *der Wert, an dem diese Bandgruppe hängt, bessert sich* – was etwas völlig anderes und sehr viel Kleineres ist als die Behauptung, das Band werde offen sein.
+**This is not a forecast and is not offered as one.** The column says: *the figure this group of bands hangs on is improving* – which is something entirely different, and a great deal smaller, than the claim that the band will be open.
 
-## 7. Woher der Verlauf kommt
+### 7. Where the history comes from
 
-Den Verlauf dieser Zahlen veröffentlicht niemand in abrufbarer Form – also führt LogRunner ihn selbst. Jede **erfolgreich** geholte Messung wandert in eine eigene kleine Datenbank (`data/propagation.sqlite`), **30 Tage rollierend**. Dreißig, weil sich die Sonne in siebenundzwanzig Tagen einmal dreht: die Wiederkehr eines koronalen Lochs ist das längste Muster, das aus diesen vier Zahlen überhaupt zu lesen ist.
+Nobody publishes the history of these figures in a form that could be fetched – so LogRunner keeps its own. Every **successfully** fetched reading goes into a small database of its own (`data/propagation.sqlite`), **30 days rolling**. Thirty, because the sun turns once in twenty-seven days: the recurrence of a coronal hole is the longest pattern anybody reads off these four numbers.
 
-Der Schlüssel ist der **Zeitstempel des Feeds selbst**, nicht der Moment des Abrufs. Der Feed wird stündlich neu gebaut; zwei Abrufe innerhalb derselben Stunde sind damit dieselbe Messung und überschreiben sich.
+The key is the **feed's own timestamp**, not the moment of the fetch. The feed is rebuilt hourly; two fetches within the same hour are therefore the same reading and overwrite each other.
 
-Praktische Folgen:
+What follows from that in practice:
 
-* Der Trend wird **nie** über das Netz gelesen. Er kommt von der Platte und steht deshalb auch
-  ohne Verbindung da.
-* Ein gelöschter Zwischenspeicher (`solar.json`) kostet die **Karten**, nicht die Kurven.
-* Ein gelöschter Verlauf kostet die **Kurven**, nicht die Karten.
-* Die Datei darf jederzeit gelöscht werden; verloren ist dann ein Monat kleiner Kurven.
-* Am Fuß des Panels steht, wie viele Messungen gespeichert sind, im Tooltip der Pfad.
+* The trend is **never** read over the network. It comes off the disk and is therefore there
+  without a connection.
+* A deleted cache (`solar.json`) costs the **cards**, not the lines.
+* A deleted history costs the **lines**, not the cards.
+* The file may be deleted at any time; what is lost is a month of small lines and nothing else.
+* The foot of the panel says how many readings are stored, and the tooltip gives the path.
 
-Solange zu wenige Messungen vorliegen, sagt das Panel das **in Worten**. Vier Karten ohne Pfeil sähen sonst nach einer kaputten Anzeige aus statt nach einer wartenden.
-
-<img width="900" height="658" alt="LogRunner_Propagation_900" src="https://github.com/user-attachments/assets/637eb4bb-b96d-4af5-9365-4a38721a4d69" />
+While too few readings are on hand, the panel says so **in words**. Four cards without arrows would otherwise look like a broken display rather than a waiting one.
