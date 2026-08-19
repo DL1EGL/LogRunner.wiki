@@ -38,7 +38,14 @@ The band map display shows the individual DX cluster reports on the respective b
 
 <img width="900" height="1054" alt="LogRunner_DX_cluster_bandmap_900" src="https://github.com/user-attachments/assets/f8141346-89f3-4ae7-84dc-a26f0c610629" />
 
-### DX cluster Statistics
+### DX cluster > Statistics
+
+The DX Cluster Statistics feature collects and logs spots over a 6-hour period. The received reports are tallied in 15-minute intervals.
+
+For a clear overview, the data is broken down by continent, with each continent represented as a color-coded section in the chart. The display can be customized using filter functions for band and mode.
+
+Purpose of the visualization:
+This visualization is designed to identify band openings in specific target regions at an early stage based on the activity and distribution of DX spots.
 
 <img width="900" height="861" alt="LogRunner_DX_cluster_Statistics_900" src="https://github.com/user-attachments/assets/fb0b5cea-0bdd-4d31-9cb5-373c65e1dc9f" />
 
