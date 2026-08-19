@@ -10,6 +10,10 @@
 
 DX Cluster Servers displays the connection status with each server in the DX Cluster network.
 
+**Disconnect all / Connect all** disconnects all connections or establishes a connection to all servers.
+
+**Clear list** deletes all DX Cluster messages stored in LogRunner
+
 <img width="1205" height="206" alt="LogRunner_DX_cluster_Servers" src="https://github.com/user-attachments/assets/dc56b0f6-cff6-44cd-8b01-3258fc6eadbf" />
 
 ### DX cluster > Filter
