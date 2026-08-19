@@ -4,46 +4,6 @@
 ### Detail view
 <img width="900" height="845" alt="LogRunner_View_Detailt_900" src="https://github.com/user-attachments/assets/c664ffc8-f4a3-475e-90d7-9ac41b70ce8c" />
 
-### Worked bands
-<img width="900" height="543" alt="LogRunner_WorkedBands_900" src="https://github.com/user-attachments/assets/c901282e-e9c5-4514-8bf6-47468a8e6403" />
-
-### Map
-<img width="900" height="854" alt="LogRunner_Map_Map_900" src="https://github.com/user-attachments/assets/5e61d93d-5288-4135-948d-88422c203056" />
-
-### Globe
-<img width="900" height="854" alt="LogRunner_Map_Globe_900" src="https://github.com/user-attachments/assets/d29f7fb4-d76f-41ea-9984-0b98c56f1986" />
-
-### Azimuth
-<img width="900" height="854" alt="LogRunner_Map_Azimuth_900" src="https://github.com/user-attachments/assets/51b0e7da-2946-4306-a4e7-5a60731d1c78" />
-
-### Path
-<img width="900" height="854" alt="LogRunner_Map_Map_Path_900" src="https://github.com/user-attachments/assets/fe4b677f-f7cf-4eb2-af50-534774533637" />
-
-### Locator grid
-<img width="900" height="854" alt="LogRunner_Map_Globe_Path_Grid_900" src="https://github.com/user-attachments/assets/be729621-ece8-4d60-94e6-a8cbe74d1fdf" />
-
-### CQ Zones
-<img width="900" height="854" alt="LogRunner_Map_Globe_Path_CQZone_900" src="https://github.com/user-attachments/assets/02a6b310-1759-4cb0-93fd-8a7e49784979" />
-
-### ITU Zones
-<img width="900" height="854" alt="LogRunner_Map_Globe_Path_ITUZone_900" src="https://github.com/user-attachments/assets/34f5a0a2-3677-4aeb-b0ad-7799923827bc" />
-
-### Prefix
-<img width="900" height="854" alt="LogRunner_Map_Globe_Path_Prefix_900" src="https://github.com/user-attachments/assets/4f03c8b7-f8eb-49bc-ae85-435355c4aa6f" />
-
-### Waterfall
-
-Native support for the ICOM CI-V protocol allows the waterfall display to be shown in LogRunner. Above the display, messages from the DX clusters for the visible amateur radio band are shown. Clicking on a message synchronises the transceiver to the relevant frequency and mode.
-<img width="900" height="738" alt="LogRunner_Waterfall_900" src="https://github.com/user-attachments/assets/fd7353ac-0a08-4994-a4cc-fba9762cdfb7" />
-
-### Propagation
-
-The only section in LogRunner that doesn’t do anything. It doesn’t fill in any fields, doesn’t change any QSOs and doesn’t set any frequencies. It answers the question that arises **before** you turn the tuning knob: Is there a signal at all – and if so, where? The figures come from **hamqsl.com** (N0NBH). LogRunner fetches them at most once an hour and stores the response locally. Without a connection, the last retrieval remains displayed with its timestamp; after three hours without fresh data, the panel marks it as *out of date*.
-
-<img width="900" height="658" alt="LogRunner_Propagation_900" src="https://github.com/user-attachments/assets/716f42ee-7fc1-4e2e-9446-9ea3fc1a0d3f" />
-
----
-
 ### DX cluster
 
 ### DX cluster Servers
@@ -67,3 +27,49 @@ The band map display shows the individual DX cluster reports on the respective b
 ### DX cluster Statistics
 
 <img width="900" height="861" alt="LogRunner_DX_cluster_Statistics_900" src="https://github.com/user-attachments/assets/fb0b5cea-0bdd-4d31-9cb5-373c65e1dc9f" />
+
+### Log
+
+The log table displays the connections stored in the log database in a tabular overview. The log table can be filtered by call sign, band, mode, submode, and date/time. If only the beginning of a call sign is entered in the call sign field, the log table will be filtered based on that portion. Each column can be sorted in ascending or descending order. Using the “Columns” function, the user can decide which data fields from the database should be displayed in the log table. Clicking on a QSO row copies the data to the QSO entry form. From that point on, the station’s location is displayed on the map views.
+Double-clicking opens qrz.com The “Delete” button deletes the entry from the database. The “Delete” action does not prompt a confirmation, and it cannot be undone.
+
+<img width="900" height="820" alt="LogRunner_Log_Columns_900" src="https://github.com/user-attachments/assets/1b1914eb-6b60-40a0-aef8-bff1272cdc63" />
+
+### Map
+
+<img width="900" height="854" alt="LogRunner_Map_Map_900" src="https://github.com/user-attachments/assets/5e61d93d-5288-4135-948d-88422c203056" />
+
+### Globe
+<img width="900" height="854" alt="LogRunner_Map_Globe_900" src="https://github.com/user-attachments/assets/d29f7fb4-d76f-41ea-9984-0b98c56f1986" />
+
+### Azimuth
+<img width="900" height="854" alt="LogRunner_Map_Azimuth_900" src="https://github.com/user-attachments/assets/51b0e7da-2946-4306-a4e7-5a60731d1c78" />
+
+### Path
+<img width="900" height="854" alt="LogRunner_Map_Map_Path_900" src="https://github.com/user-attachments/assets/fe4b677f-f7cf-4eb2-af50-534774533637" />
+
+### Locator grid
+<img width="900" height="854" alt="LogRunner_Map_Globe_Path_Grid_900" src="https://github.com/user-attachments/assets/be729621-ece8-4d60-94e6-a8cbe74d1fdf" />
+
+### CQ Zones
+<img width="900" height="854" alt="LogRunner_Map_Globe_Path_CQZone_900" src="https://github.com/user-attachments/assets/02a6b310-1759-4cb0-93fd-8a7e49784979" />
+
+### ITU Zones
+<img width="900" height="854" alt="LogRunner_Map_Globe_Path_ITUZone_900" src="https://github.com/user-attachments/assets/34f5a0a2-3677-4aeb-b0ad-7799923827bc" />
+
+### Prefix
+<img width="900" height="854" alt="LogRunner_Map_Globe_Path_Prefix_900" src="https://github.com/user-attachments/assets/4f03c8b7-f8eb-49bc-ae85-435355c4aa6f" />
+
+### Propagation
+
+The only section in LogRunner that doesn’t do anything. It doesn’t fill in any fields, doesn’t change any QSOs and doesn’t set any frequencies. It answers the question that arises **before** you turn the tuning knob: Is there a signal at all – and if so, where? The figures come from **hamqsl.com** (N0NBH). LogRunner fetches them at most once an hour and stores the response locally. Without a connection, the last retrieval remains displayed with its timestamp; after three hours without fresh data, the panel marks it as *out of date*.
+
+<img width="900" height="658" alt="LogRunner_Propagation_900" src="https://github.com/user-attachments/assets/716f42ee-7fc1-4e2e-9446-9ea3fc1a0d3f" />
+
+### Waterfall
+
+Native support for the ICOM CI-V protocol allows the waterfall display to be shown in LogRunner. Above the display, messages from the DX clusters for the visible amateur radio band are shown. Clicking on a message synchronises the transceiver to the relevant frequency and mode.
+<img width="900" height="738" alt="LogRunner_Waterfall_900" src="https://github.com/user-attachments/assets/fd7353ac-0a08-4994-a4cc-fba9762cdfb7" />
+
+### Worked bands
+<img width="900" height="543" alt="LogRunner_WorkedBands_900" src="https://github.com/user-attachments/assets/c901282e-e9c5-4514-8bf6-47468a8e6403" />
