@@ -31,6 +31,11 @@
 ### Prefix
 <img width="900" height="854" alt="LogRunner_Map_Globe_Path_Prefix_900" src="https://github.com/user-attachments/assets/4f03c8b7-f8eb-49bc-ae85-435355c4aa6f" />
 
+### Waterfall
+
+Native support for the ICOM CI-V protocol allows the waterfall display to be shown in LogRunner. Above the display, messages from the DX clusters for the visible amateur radio band are shown. Clicking on a message synchronises the transceiver to the relevant frequency and mode.
+<img width="900" height="738" alt="LogRunner_Waterfall_900" src="https://github.com/user-attachments/assets/fd7353ac-0a08-4994-a4cc-fba9762cdfb7" />
+
 ### Propagation
 
 The only section in LogRunner that doesn’t do anything. It doesn’t fill in any fields, doesn’t change any QSOs and doesn’t set any frequencies. It answers the question that arises **before** you turn the tuning knob: Is there a signal at all – and if so, where? The figures come from **hamqsl.com** (N0NBH). LogRunner fetches them at most once an hour and stores the response locally. Without a connection, the last retrieval remains displayed with its timestamp; after three hours without fresh data, the panel marks it as *out of date*.
