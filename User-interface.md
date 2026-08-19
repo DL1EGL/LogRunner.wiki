@@ -18,7 +18,7 @@ If “My region” is selected, only reports from your own region will be displa
 
 You can reset all filters by clicking “Clear filter.”
 
-<img width="1173" height="221" alt="LogRunner_DX_cluster_Filters" src="https://github.com/user-attachments/assets/b51a0c5f-45df-4b7a-854c-7c55a371d686" />
+<img width="900" height="170" alt="LogRunner_DX_cluster_Filters_900" src="https://github.com/user-attachments/assets/4394906b-4091-46bd-8bae-cfd8d57a0a3e" />
 
 ### DX cluster Alarm
 
