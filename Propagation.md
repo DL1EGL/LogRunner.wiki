@@ -1,3 +1,6 @@
+
+<img width="900" height="658" alt="LogRunner_Propagation_900" src="https://github.com/user-attachments/assets/716f42ee-7fc1-4e2e-9446-9ea3fc1a0d3f" />
+
 The one part of LogRunner that touches nothing. It fills no field, changes no QSO and sets no frequency. It answers the question that comes **before** reaching for the tuning knob: is anything happening at all – and if so, where?
 
 The figures come from **hamqsl.com** (N0NBH). LogRunner fetches them at most once an hour and keeps the answer locally. With no connection the last fetch stays on screen with its timestamp; after three hours without fresh figures the panel marks them *out of date*.
