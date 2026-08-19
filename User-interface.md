@@ -72,7 +72,9 @@ Native support for the ICOM CI-V protocol allows the waterfall display to be sho
 
 **Important:** The transceiver should be set to **FIX** for the waterfall display. If CENT is enabled, the waterfall display in LogRunner will jump when the frequency is changed beyond the transceiver's VFO range.
 
-<img width="900" height="738" alt="LogRunner_Waterfall_900" src="https://github.com/user-attachments/assets/fd7353ac-0a08-4994-a4cc-fba9762cdfb7" />
+**Drop after** “Drop after” specifies the time after which DX cluster reports are deleted.
+
+<img width="900" height="732" alt="LogRunner_Waterfall3_900" src="https://github.com/user-attachments/assets/ae8bb226-4b39-430c-82fd-d69947662849" />
 
 ### Worked bands
 <img width="900" height="543" alt="LogRunner_WorkedBands_900" src="https://github.com/user-attachments/assets/c901282e-e9c5-4514-8bf6-47468a8e6403" />
