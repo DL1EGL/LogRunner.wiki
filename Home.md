@@ -14,7 +14,7 @@ The Australian Logrunner (Orthonyx temminckii) is a small, stocky ground-dwellin
 
 ### Development environment
 
-LogRunner was developed largely with the support of Claude.Code. The Pro plan and the Claude.Code Sonet 5.0 model were used. Development took approximately two months until the first public release. A great deal of time was spent on prompt design, repeatedly tweaking the user interface to ensure an optimal workflow, and testing the features.
+LogRunner was developed largely with the support of Claude.Code. The Pro plan and the Claude.Code Sonet 5.0 model were used. Development began in early August 2026, after I had been unable to find a logbook programme that met my requirements 100 per cent. My role in this project is that of a product manager. A great deal of time was spent on prompt design, repeatedly tweaking the user interface to ensure an optimal workflow, and testing the features.
 
 **Please note**: I myself have not written a single line of code in this project so far.
 
