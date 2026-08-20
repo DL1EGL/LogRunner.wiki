@@ -66,6 +66,8 @@ Double-clicking opens qrz.com The “Delete” button deletes the entry from the
 
 ### Map
 
+LogRunner offers a range of map projections and allows you to overlay relevant information. The geodata for the map projections is sourced from [Natural Earth](https://www.naturalearthdata.com/).
+
 <img width="900" height="854" alt="LogRunner_Map_Map_900" src="https://github.com/user-attachments/assets/5e61d93d-5288-4135-948d-88422c203056" />
 
 ### Map > Globe
