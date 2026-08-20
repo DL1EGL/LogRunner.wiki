@@ -95,6 +95,10 @@ LogRunner offers a range of map projections and allows you to overlay relevant i
 
 **Drop after** The setting configured under DX Cluster > Band map > Drop after x Minutes — also applies to the waterfall display.
 
+### Map > IOTA
+
+ToDo
+
 ### Propagation
 
 The only section in LogRunner that doesn’t do anything. It doesn’t fill in any fields, doesn’t change any QSOs and doesn’t set any frequencies. It answers the question that arises **before** you turn the tuning knob: Is there a signal at all – and if so, where? The figures come from **hamqsl.com** (N0NBH). LogRunner fetches them at most once an hour and stores the response locally. Without a connection, the last retrieval remains displayed with its timestamp; after three hours without fresh data, the panel marks it as *out of date*.
