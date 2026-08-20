@@ -86,10 +86,12 @@ LogRunner offers a range of map projections and allows you to overlay relevant i
 
 * IOTA
 <img width="900" height="525" alt="LogRunner_Map_Globe_IOTA_900" src="https://github.com/user-attachments/assets/d4ef35dc-ff2c-4238-b3e0-e9912b54ef1f" />
+
+IOTA Detail view after a IOTA id was clicked
 <img width="900" height="524" alt="LogRunner_Map_Globe_IOTA_All_Informations_900" src="https://github.com/user-attachments/assets/5eb67c9f-f5c6-4681-b2db-8190eb83bd75" />
 
 * ITU Zones
-<img width="900" height="525" alt="LogRunner_Map_Globe_IOTA_900" src="https://github.com/user-attachments/assets/83e0f23e-90a2-4b80-a96a-9884afa4ec32" />
+<img width="900" height="524" alt="LogRunner_Map_Globe_ITU-Zones_900" src="https://github.com/user-attachments/assets/693d59e1-b80b-444e-8123-6a2dfce3d01d" />
 
 
 * Locator Grid
