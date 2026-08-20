@@ -18,6 +18,8 @@ LogRunner was developed largely with the support of Claude.Code. The Pro plan an
 
 **Please note**: I myself have not written a single line of code in this project so far.
 
+The first public release is scheduled for mid/end-September 2026. If you’d like to try your hand at being a beta tester, please feel free to contact me. I’ll then send you the latest beta version.
+
 ### Disclaimer
 
 LogRunner is provided free of charge and without any warranty. Use of the service is entirely at your own risk.
