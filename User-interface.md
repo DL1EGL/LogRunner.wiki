@@ -68,47 +68,45 @@ Double-clicking opens qrz.com The “Delete” button deletes the entry from the
 
 LogRunner offers a range of map projections and allows you to overlay relevant information. The geodata for the map projections is sourced from [Natural Earth](https://www.naturalearthdata.com/).The map projections also work without restriction in offline mode.
 
-<img width="900" height="854" alt="LogRunner_Map_Map_900" src="https://github.com/user-attachments/assets/5e61d93d-5288-4135-948d-88422c203056" />
+<img width="900" height="524" alt="LogRunner_Map_Map_900" src="https://github.com/user-attachments/assets/b6e152be-1dad-4e06-aa68-275f22230463" />
 
 ### Map > Globe
-<img width="900" height="854" alt="LogRunner_Map_Globe_900" src="https://github.com/user-attachments/assets/d29f7fb4-d76f-41ea-9984-0b98c56f1986" />
+<img width="900" height="525" alt="LogRunner_Map_Globe_900" src="https://github.com/user-attachments/assets/788da012-84f4-42d4-ba8d-4a9632225869" />
 
 ### Map > Azimuth
-<img width="900" height="854" alt="LogRunner_Map_Azimuth_900" src="https://github.com/user-attachments/assets/51b0e7da-2946-4306-a4e7-5a60731d1c78" />
+<img width="900" height="524" alt="LogRunner_Map_Azimuth_900" src="https://github.com/user-attachments/assets/23daed79-deed-4f56-9900-c54d32abe994" />
 
 ### Map > Map/Globe/Azimuth > Optional information that can be displayed
 
 * CQ Zones
+<img width="900" height="525" alt="LogRunner_Map_Globe_CQ-Zones_900" src="https://github.com/user-attachments/assets/384afbec-30a6-4c9f-9a70-c9106a61f40d" />
+
 * DX cluster
+<img width="900" height="524" alt="LogRunner_Map_Globe_DX-Spots_900" src="https://github.com/user-attachments/assets/a9856c5f-43fc-43c4-8c5c-c52e3a9fcbd7" />
+
 * IOTA
+<img width="900" height="525" alt="LogRunner_Map_Globe_IOTA_900" src="https://github.com/user-attachments/assets/d4ef35dc-ff2c-4238-b3e0-e9912b54ef1f" />
+<img width="900" height="524" alt="LogRunner_Map_Globe_IOTA_All_Informations_900" src="https://github.com/user-attachments/assets/5eb67c9f-f5c6-4681-b2db-8190eb83bd75" />
+
 * ITU Zones
+<img width="900" height="525" alt="LogRunner_Map_Globe_IOTA_900" src="https://github.com/user-attachments/assets/83e0f23e-90a2-4b80-a96a-9884afa4ec32" />
+
+
 * Locator Grid
+<img width="900" height="525" alt="LogRunner_Map_Globe_LocatorGrid_900" src="https://github.com/user-attachments/assets/c222ac7e-3bee-4757-adb0-d5b1cc36da9e" />
+
 * Log
+<img width="900" height="525" alt="LogRunner_Map_Globe_Log_900" src="https://github.com/user-attachments/assets/22d8c8fd-99f2-4a5f-9da1-d7e069a4a2d7" />
+
 * Path
+<img width="900" height="524" alt="LogRunner_Map_Globe_Path_GreyLine_900" src="https://github.com/user-attachments/assets/3b24de30-b454-4cf3-9aa8-8495e83744a9" />
+
 * Prefix
+<img width="900" height="525" alt="LogRunner_Map_Globe_Prefix_900" src="https://github.com/user-attachments/assets/c96fb658-9dea-4a0e-a9d9-166282742b44" />
 
-### Map > CQ Zones
-<img width="900" height="854" alt="LogRunner_Map_Globe_Path_CQZone_900" src="https://github.com/user-attachments/assets/02a6b310-1759-4cb0-93fd-8a7e49784979" />
-
-### Map > DX cluster
 
 **Drop after** The setting configured under DX Cluster > Band map > Drop after x Minutes — also applies to the waterfall display.
 
-### Map > IOTA
-
-ToDo
-
-### Map > ITU Zones
-<img width="900" height="854" alt="LogRunner_Map_Globe_Path_ITUZone_900" src="https://github.com/user-attachments/assets/34f5a0a2-3677-4aeb-b0ad-7799923827bc" />
-
-### Map > Locator grid
-<img width="900" height="854" alt="LogRunner_Map_Globe_Path_Grid_900" src="https://github.com/user-attachments/assets/be729621-ece8-4d60-94e6-a8cbe74d1fdf" />
-
-### Map > Path
-<img width="900" height="854" alt="LogRunner_Map_Map_Path_900" src="https://github.com/user-attachments/assets/fe4b677f-f7cf-4eb2-af50-534774533637" />
-
-### Map > Prefix
-<img width="900" height="854" alt="LogRunner_Map_Globe_Path_Prefix_900" src="https://github.com/user-attachments/assets/4f03c8b7-f8eb-49bc-ae85-435355c4aa6f" />
 
 ### Propagation
 
