@@ -82,6 +82,7 @@ LogRunner offers a range of map projections and allows you to overlay relevant i
 <img width="900" height="525" alt="LogRunner_Map_Globe_CQ-Zones_900" src="https://github.com/user-attachments/assets/384afbec-30a6-4c9f-9a70-c9106a61f40d" />
 
 * DX cluster
+**Drop after** The setting configured under DX Cluster > Band map > Drop after x Minutes — also applies to the waterfall display.
 <img width="900" height="524" alt="LogRunner_Map_Globe_DX-Spots_900" src="https://github.com/user-attachments/assets/a9856c5f-43fc-43c4-8c5c-c52e3a9fcbd7" />
 
 * IOTA
@@ -105,10 +106,6 @@ IOTA Detail view after a IOTA id was clicked
 
 * Prefix
 <img width="900" height="525" alt="LogRunner_Map_Globe_Prefix_900" src="https://github.com/user-attachments/assets/c96fb658-9dea-4a0e-a9d9-166282742b44" />
-
-
-**Drop after** The setting configured under DX Cluster > Band map > Drop after x Minutes — also applies to the waterfall display.
-
 
 ### Propagation
 
