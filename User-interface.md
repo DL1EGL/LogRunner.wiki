@@ -78,28 +78,17 @@ LogRunner offers a range of map projections and allows you to overlay relevant i
 
 ### Map > Map/Globe/Azimuth > Optional information that can be displayed
 
-* Path
-* Locator Grid
 * CQ Zones
-* ITU Zones
-* Prefix
 * DX cluster
 * IOTA
-
-### Map > Path
-<img width="900" height="854" alt="LogRunner_Map_Map_Path_900" src="https://github.com/user-attachments/assets/fe4b677f-f7cf-4eb2-af50-534774533637" />
-
-### Map > Locator grid
-<img width="900" height="854" alt="LogRunner_Map_Globe_Path_Grid_900" src="https://github.com/user-attachments/assets/be729621-ece8-4d60-94e6-a8cbe74d1fdf" />
+* ITU Zones
+* Locator Grid
+* Log
+* Path
+* Prefix
 
 ### Map > CQ Zones
 <img width="900" height="854" alt="LogRunner_Map_Globe_Path_CQZone_900" src="https://github.com/user-attachments/assets/02a6b310-1759-4cb0-93fd-8a7e49784979" />
-
-### Map > ITU Zones
-<img width="900" height="854" alt="LogRunner_Map_Globe_Path_ITUZone_900" src="https://github.com/user-attachments/assets/34f5a0a2-3677-4aeb-b0ad-7799923827bc" />
-
-### Map > Prefix
-<img width="900" height="854" alt="LogRunner_Map_Globe_Path_Prefix_900" src="https://github.com/user-attachments/assets/4f03c8b7-f8eb-49bc-ae85-435355c4aa6f" />
 
 ### Map > DX cluster
 
@@ -108,6 +97,18 @@ LogRunner offers a range of map projections and allows you to overlay relevant i
 ### Map > IOTA
 
 ToDo
+
+### Map > ITU Zones
+<img width="900" height="854" alt="LogRunner_Map_Globe_Path_ITUZone_900" src="https://github.com/user-attachments/assets/34f5a0a2-3677-4aeb-b0ad-7799923827bc" />
+
+### Map > Locator grid
+<img width="900" height="854" alt="LogRunner_Map_Globe_Path_Grid_900" src="https://github.com/user-attachments/assets/be729621-ece8-4d60-94e6-a8cbe74d1fdf" />
+
+### Map > Path
+<img width="900" height="854" alt="LogRunner_Map_Map_Path_900" src="https://github.com/user-attachments/assets/fe4b677f-f7cf-4eb2-af50-534774533637" />
+
+### Map > Prefix
+<img width="900" height="854" alt="LogRunner_Map_Globe_Path_Prefix_900" src="https://github.com/user-attachments/assets/4f03c8b7-f8eb-49bc-ae85-435355c4aa6f" />
 
 ### Propagation
 
