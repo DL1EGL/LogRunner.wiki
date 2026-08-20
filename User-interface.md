@@ -76,6 +76,16 @@ LogRunner offers a range of map projections and allows you to overlay relevant i
 ### Map > Azimuth
 <img width="900" height="854" alt="LogRunner_Map_Azimuth_900" src="https://github.com/user-attachments/assets/51b0e7da-2946-4306-a4e7-5a60731d1c78" />
 
+### Map > Map/Globe/Azimuth > Optional information that can be displayed
+
+* Path
+* Locator Grid
+* CQ Zones
+* ITU Zones
+* Prefix
+* DX cluster
+* IOTA
+
 ### Map > Path
 <img width="900" height="854" alt="LogRunner_Map_Map_Path_900" src="https://github.com/user-attachments/assets/fe4b677f-f7cf-4eb2-af50-534774533637" />
 
