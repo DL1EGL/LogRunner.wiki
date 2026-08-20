@@ -3,7 +3,7 @@
 
 The one part of LogRunner that touches nothing. It fills no field, changes no QSO and sets no frequency. It answers the question that comes **before** reaching for the tuning knob: is anything happening at all – and if so, where?
 
-The figures come from **(hamqsl.com N0NBH)**[text](https://hamqsl.com/). LogRunner fetches them at most once an hour and keeps the answer locally. With no connection the last fetch stays on screen with its timestamp; after three hours without fresh figures the panel marks them *out of date*.
+The figures come from [**hamqsl.com** (N0NBH)**](https://hamqsl.com/). LogRunner fetches them at most once an hour and keeps the answer locally. With no connection the last fetch stays on screen with its timestamp; after three hours without fresh figures the panel marks them *out of date*.
 
 ### 1. The eight cards
 
