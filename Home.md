@@ -7,6 +7,10 @@ LogRunner is a logbook programm for amateur radio operators that runs locally on
 
 *LogRunner for Linux and macOS will be developed once version 1.0 for Windows has been finalised.
 
+*Limitation*
+
+In the current version, LogRunner is designed as a single-operator version and, subject to this limitation, can be used as a logbook programme or for logging during contests.
+
 ###  Where does the term ‘LogRunner’ come from?
 
 The Australian Logrunner (Orthonyx temminckii) is a small, stocky ground-dwelling bird native to the rainforests of eastern Australia. Known for its distinctive foraging style, the logrunner uses its stiff, spiny tail feathers as a brace against logs and soil while vigorously kicking leaf litter sideways to uncover insects, spiders, and larvae.
