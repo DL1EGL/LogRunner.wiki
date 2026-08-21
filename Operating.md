@@ -35,3 +35,9 @@ The export file is defined in the Cabrillo entry dialog box. The “Preview” b
 
 In the current contest mode, you can switch between a **simplified contest line form** and the **full entry form** in the QSO entry screen.
 
+Depending on the **operating mode** (CW or SSB), the input fields for **RST sent** and **RST rcvd** are pre-filled with **599** and **59**, respectively. However, you can still manually overwrite these fields.
+
+
+
+
+
