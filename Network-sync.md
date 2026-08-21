@@ -47,3 +47,7 @@ The clients receive the DX cluster information from the hub. The settings in thi
 </br></br></br></br>
 
 <img width="900" height="435" alt="Logrunner_Network_sync_Tools_DX_Cluster_900" src="https://github.com/user-attachments/assets/9683a674-b147-4f97-9a8c-4a3c9abf3e0b" />
+
+**Basic data flow**
+
+The settings in the hub determine which messages are distributed to the clients. On this basis, the clients can then configure their own filters and alarm settings. 
