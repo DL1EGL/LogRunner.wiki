@@ -8,6 +8,7 @@ todo
 
 **Keyboard Shortcuts**
 
-* TAB Move forward to the next input field; the field containing the sequential number is automatically skipped.
-* SHIFT+TAB: Move back to the previous input field
-* Ctrl + Alt + Enter saves a duplicate entry, which is not normally possible.
+* TAB: Move forward to the next input field; the field containing the sequential number is automatically skipped.
+* SHIFT+TAB: Move back to the previous input field; the field containing the sequential number is automatically skipped.
+* ENTER: Pressing ENTER saves the QSO
+* CTRL + ALT + ENTER: saves a duplicate entry, which is not normally possible.
