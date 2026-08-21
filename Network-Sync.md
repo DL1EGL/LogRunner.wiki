@@ -1,0 +1,5 @@
+Via the Tools menu, the Network Sync function can be used to distribute information from LogRunner across multiple windows running on the same PC or on PCs located on the same subnet. To do this, the client windows connect to the main programme – the hub. Data is exchanged in both directions. Actions performed on the client have a direct effect on the hub and vice versa.
+
+**Waterfall display**
+
+The only exception to this is the waterfall display, as it generates too high a volume of data. If the waterfall display is to be shown on a client window, the client must be connected directly to the transceiver via the Cat control. This also limits the number of client windows displaying the waterfall to one client.
