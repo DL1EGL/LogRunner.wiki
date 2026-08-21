@@ -7,7 +7,7 @@ LogRunner is a logbook programm for amateur radio operators that runs locally on
 
 *LogRunner for Linux and macOS will be developed once version 1.0 for Windows has been finalised.
 
-*Limitation*
+**Limitation**
 
 In the current version, LogRunner is designed as a single-operator version and, subject to this limitation, can be used as a logbook programme or for logging during contests.
 
