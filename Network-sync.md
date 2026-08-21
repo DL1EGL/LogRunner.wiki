@@ -7,3 +7,9 @@ Via the Tools menu, the Network sync function can be used to distribute informat
 The only exception to this is the waterfall display, as it generates too high a volume of data. If the waterfall display is to be shown on a client window, the client must be connected directly to the transceiver via the Cat control. This also limits the number of client windows displaying the waterfall to one client.
 
 <img width="900" height="584" alt="Logrunner_Network_sync_900" src="https://github.com/user-attachments/assets/8eb90b88-b712-43a8-afa3-906990719396" />
+
+**Sample**
+
+Below is an example showing three active client connections on a desktop. All four instances (1x hub, 3x clients) are running in dark mode.
+
+<img width="900" height="511" alt="Logrunner_Network_sync_Sample_Darkmode_Hub_and_three_clients_900" src="https://github.com/user-attachments/assets/de034bbd-8567-4bff-add7-02ba83d471dc" />
