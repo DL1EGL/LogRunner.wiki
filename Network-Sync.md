@@ -1,3 +1,5 @@
+If a single central window is not sufficient and you need to display more information and functions simultaneously – which cannot all fit on a single monitor or PC – that is what the Network Sync feature is designed for.
+
 Via the Tools menu, the Network Sync function can be used to distribute information from LogRunner across multiple windows running on the same PC or on PCs located on the same subnet. To do this, the client windows connect to the main programme – the hub. Data is exchanged in both directions. Actions performed on the client have a direct effect on the hub and vice versa.
 
 **Waterfall display**
