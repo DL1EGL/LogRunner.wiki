@@ -1,4 +1,4 @@
-LogRunner distinguishes between the “Logbook” and “Contest” modes.
+LogRunner distinguishes between the **Logbook** and **Contest** mode.
 
 ### Logbook
 
