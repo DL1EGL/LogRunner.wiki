@@ -1,6 +1,6 @@
 ### Welcome to the LogRunner wiki!
 
-<p align="center"><img width="250" height="258" alt="LogRunner250" src="https://github.com/user-attachments/assets/99bdd97d-9086-4db8-8c8f-c07713a0826a" /></p>
+<p align="center"><img width="250" height="260" alt="LogRunner_Bright_crop_250" src="https://github.com/user-attachments/assets/7248ff72-2b2c-454f-870a-8a437ef43310" /></p>
 
 LogRunner is a logbook programm for amateur radio operators that runs locally on your computer and is available for Windows, macOS* and Linux*. LogRunner is a fully-fledged logbook programme, but its standout feature is its direct connection to wavelog via the API v2 interface.
 
