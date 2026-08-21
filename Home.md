@@ -19,6 +19,10 @@ LogRunner was developed largely with the support of Claude.Code. The Pro plan an
 
 The first public release is scheduled for mid/end-September 2026. If you’d like to try your hand at being a beta tester, please feel free to contact me. I’ll then send you the latest beta version (**at the moment Windows only**).
 
+### Development costs
+
+Development costs currently amount to approximately €500,- due to the use of Claude.Code. Sponsors are welcome and will be named here upon request.
+
 ### Disclaimer
 
 LogRunner is provided free of charge and without any warranty. Use of the service is entirely at your own risk.
