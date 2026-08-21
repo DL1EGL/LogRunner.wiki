@@ -30,3 +30,8 @@ The export file is defined in the Cabrillo entry dialog box. The “Preview” b
 * **SHIFT+TAB** Move back to the previous input field; the field containing the sequential number is automatically skipped.
 * **ENTER** Pressing ENTER saves the QSO
 * **CTRL + ALT + ENTER** saves a duplicate entry, which is not normally possible.
+
+**Import Form**
+
+In the current contest mode, you can switch between a **simplified contest line form** and the **full entry form** in the QSO entry screen.
+
