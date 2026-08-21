@@ -2,7 +2,11 @@ LogRunner distinguishes between the “Logbook” and “Contest” modes.
 
 ### Logbook
 
-todo
+**Keyboard Shortcuts**
+
+* **TAB** Move forward to the next input field
+* **SHIFT+TAB** Move back to the previous input field
+* **ENTER** Pressing ENTER saves the QSO
 
 ### Contest
 
