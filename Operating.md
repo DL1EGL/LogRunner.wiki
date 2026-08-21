@@ -1,10 +1,10 @@
 LogRunner distinguishes between the “Logbook” and “Contest” modes.
 
-*** Logbook
+### Logbook
 
 todo
 
-*** Contest
+### Contest
 
 **Keyboard Shortcuts**
 
