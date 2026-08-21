@@ -50,4 +50,8 @@ The clients receive the DX cluster information from the hub. The settings in thi
 
 **Basic data flow**
 
-The settings in the hub determine which messages are distributed to the clients. On this basis, the clients can then configure their own filters and alarm settings. 
+The settings in the hub determine which messages are distributed to the clients. On this basis, the clients can then configure their own filters and alarm settings.
+
+**Example**
+
+If the hub filters messages originating from Europe, then only this information will reach the clients. Individual clients can then apply different filters, for example to display only CW messages or only messages for the 20m band. 
