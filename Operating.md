@@ -18,6 +18,8 @@ You can define the contest for which you want to log QSOs via the Tools > Contes
 * **Exchange** The field containing the required information for the contest
 * **Duplicate counts** How duplicates are handled
 
+Click the **End** button to end the contest. Click the **Resume** button to continue logging.
+
 **Export Contest**
 
 The export file is defined in the Cabrillo entry dialog box. The “Preview” button allows you to preview the file, and the “Write file” button creates the Cabrillo file.
