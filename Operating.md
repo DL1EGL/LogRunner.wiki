@@ -9,6 +9,7 @@ LogRunner distinguishes between the **Logbook** and **Contest** mode.
 * **ENTER** Pressing ENTER saves the QSO
 
 ### Contest
+<img width="900" height="180" alt="LogRunner_Contest_900" src="https://github.com/user-attachments/assets/d9044c68-e3cc-4812-8edc-1b53d3a6229f" />
 
 **Define Contest**
 
