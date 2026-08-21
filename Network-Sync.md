@@ -5,3 +5,5 @@ Via the Tools menu, the Network Sync function can be used to distribute informat
 **Waterfall display**
 
 The only exception to this is the waterfall display, as it generates too high a volume of data. If the waterfall display is to be shown on a client window, the client must be connected directly to the transceiver via the Cat control. This also limits the number of client windows displaying the waterfall to one client.
+
+<img width="900" height="564" alt="Logrunner_Network_sync_900" src="https://github.com/user-attachments/assets/d8e6a255-fbf1-4402-aa69-b4ec8c1fd788" />
