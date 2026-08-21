@@ -10,6 +10,18 @@ LogRunner distinguishes between the “Logbook” and “Contest” modes.
 
 ### Contest
 
+**Define Contest**
+
+You can define the contest for which you want to log QSOs via the Tools > Contests menu. The input form includes the following fields:
+
+* **Contest** The name of the contest
+* **Exchange** The field containing the required information for the contest
+* **Duplicate counts** How duplicates are handled
+
+**Export Contest**
+
+The export file is defined in the Cabrillo entry dialog box. The “Preview” button allows you to preview the file, and the “Write file” button creates the Cabrillo file.
+
 **Keyboard Shortcuts**
 
 * **TAB** Move forward to the next input field; the field containing the sequential number is automatically skipped.
