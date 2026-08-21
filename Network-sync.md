@@ -8,6 +8,27 @@ The only exception to this is the waterfall display, as it generates too high a 
 
 <img width="900" height="584" alt="Logrunner_Network_sync_900" src="https://github.com/user-attachments/assets/8eb90b88-b712-43a8-afa3-906990719396" />
 
+</br></br>
+</br></br>
+
+**Typical command:**
+LogRunner.exe --client Bandmap --mask cluster:map
+
+</br></br>
+</br></br>
+
+| Identifier | Displays |
+| --- | --- |
+| (blank) | List all new or modified files |
+| cluster:table | DX cluster, table |
+| cluster:map | DX cluster, band map |
+| cluster:stats | DX cluster, statistics |
+| cluster:logTable | Logbook table |
+| cluster:map | Map |
+| cluster:solar | Solar activity |
+| cluster:scope | Band scope |
+| cluster:workedBands | Band matrix |
+
 **Sample**
 
 Below is an example showing three active client connections on a desktop. All four instances (1x hub, 3x clients) are running in dark mode.
