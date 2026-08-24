@@ -12,8 +12,6 @@ The only exception to this is the waterfall display, as it generates too high a 
 
 **Typical command:**
 
-<br>
-
 LogRunner.exe --client Bandmap --mask cluster:map
 
 <br>
@@ -46,6 +44,8 @@ Filters and alarms can be set separately for each client.
 <br>
 
 <img width="900" height="435" alt="Logrunner_Network_sync_Tools_DX_Cluster_900" src="https://github.com/user-attachments/assets/9683a674-b147-4f97-9a8c-4a3c9abf3e0b" />
+
+<br>
 
 **Basic data flow**
 
