@@ -37,7 +37,7 @@ Below is an example showing three active client connections on a desktop. All fo
 
 Filters and alarms can be set separately for each client.
 
-</br></br></br></br>
+<br></br><br></br>
 
 <img width="900" height="511" alt="Logrunner_Network_sync_Sample_Darkmode_Hub_and_three_clients_900" src="https://github.com/user-attachments/assets/de034bbd-8567-4bff-add7-02ba83d471dc" />
 
