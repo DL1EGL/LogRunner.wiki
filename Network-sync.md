@@ -8,14 +8,15 @@ The only exception to this is the waterfall display, as it generates too high a 
 
 <img width="900" height="584" alt="Logrunner_Network_sync_900" src="https://github.com/user-attachments/assets/8eb90b88-b712-43a8-afa3-906990719396" />
 
-</br></br>
-</br></br>
+<br>
 
 **Typical command:**
+
+<br>
+
 LogRunner.exe --client Bandmap --mask cluster:map
 
-</br></br>
-</br></br>
+<br>
 
 | Identifier | Displays |
 | --- | --- |
@@ -34,17 +35,15 @@ LogRunner.exe --client Bandmap --mask cluster:map
 Below is an example showing three active client connections on a desktop. All four instances (1x hub, 3x clients) are running in dark mode.
 
 **Filters and Alarms**
+<br>
 
 Filters and alarms can be set separately for each client.
 
-<br></br><br></br>
+<br>
 
 <img width="900" height="511" alt="Logrunner_Network_sync_Sample_Darkmode_Hub_and_three_clients_900" src="https://github.com/user-attachments/assets/de034bbd-8567-4bff-add7-02ba83d471dc" />
 
-**Client / Tools / DX cluster**
-
-The clients receive the DX cluster information from the hub. The settings in this menu must therefore be left blank.
-</br></br></br></br>
+<br>
 
 <img width="900" height="435" alt="Logrunner_Network_sync_Tools_DX_Cluster_900" src="https://github.com/user-attachments/assets/9683a674-b147-4f97-9a8c-4a3c9abf3e0b" />
 
