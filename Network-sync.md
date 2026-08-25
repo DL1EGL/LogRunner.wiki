@@ -6,9 +6,13 @@ Via the Tools menu, the Network sync function can be used to distribute informat
 
 The only exception to this is the waterfall display, as it generates too high a volume of data. If the waterfall display is to be shown on a client window, the client must be connected directly to the transceiver via the Cat control. This also limits the number of client windows displaying the waterfall to one client.
 
-<img width="900" height="584" alt="Logrunner_Network_sync_900" src="https://github.com/user-attachments/assets/8eb90b88-b712-43a8-afa3-906990719396" />
+**Example**
+
+The example below shows the LogRunner Hub at the top centre. Below this, a client displays the bands worked for the call sign entered in the call sign field. At the top right, a client window shows the propagation conditions, and below that is the globe with the current path. In the top left-hand corner, the display captured via the Capture function from the HDMI output is also shown in a client window. In the bottom left-hand corner, you can see the band map, which is updated based on reports from the DX Cluster.
 
 <br>
+
+<img width="900" height="361" alt="Logrunner_Network_sync_900_example1" src="https://github.com/user-attachments/assets/a6e46e25-5abe-4db0-a3df-4e02a3d59ed7" />
 
 **Typical command:**
 
