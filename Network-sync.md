@@ -10,11 +10,17 @@ The only exception to this is the waterfall display, as it generates too high a 
 
 The example below shows the LogRunner Hub at the top centre. Below this, a client displays the bands worked for the call sign entered in the call sign field. At the top right, a client window shows the propagation conditions, and below that is the globe with the current path. In the top left-hand corner, the display captured via the Capture function from the HDMI output is also shown in a client window. In the bottom left-hand corner, you can see the band map, which is updated based on reports from the DX Cluster.
 
+Capture function
+
+A simple HDMI-to-USB capture card is required for the capture function. The HDMI output of the Icom IC-7300 MK2 is connected to this card. LogRunner uses ffmpeg to display this signal in the client window. 
+
 <br>
 
 <img width="900" height="361" alt="Logrunner_Network_sync_900_example1" src="https://github.com/user-attachments/assets/a6e46e25-5abe-4db0-a3df-4e02a3d59ed7" />
 
 **Typical command:**
+
+<br>
 
 LogRunner.exe --client Bandmap --mask cluster:map
 
